@@ -1,0 +1,280 @@
+<!DOCTYPE html>
+<html lang="sl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Fitnes Center Titan – Članstva in cenik</title>
+  <link rel="stylesheet" href="css/paketi.css" />
+  <link rel="icon" type="image/x-icon" href="slike/fitnes_icon.jpg" />
+</head>
+<body>
+
+  <!-- Navigacija (enaka kot v Index.html) -->
+  <header id="glava" class="titan-navbar">
+    <div class="navbar-container">
+      <a href="Index.html" class="navbar-brand">
+        <span class="brand-badge">T</span>
+        <div class="brand-text">
+          <span class="brand-accent">TITAN</span>
+          <span class="brand-sub">FITNES CENTER</span>
+        </div>
+      </a>
+
+      <button class="mobile-menu-toggle" id="mobileMenuBtn" aria-label="Odpri meni" aria-expanded="false">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
+      <div class="navbar-collapse" id="navbarCollapse">
+        <nav class="navbar-links">
+          <a href="Index.html">Domov</a>
+          <a href="Index.html#ponudba">Ponudba</a>
+          <a href="Index.html#urnik">Urnik</a>
+          <a href="paketi.html" class="active">Članstva</a>
+          <a href="#faq">Vprašanja</a>
+        </nav>
+
+        <div class="navbar-cta">
+          <span class="navbar-hours">06:00 – 22:00</span>
+          <a href="#paketi-seznam" class="btn-gold">Pridruži se</a>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- Glavni razdelek: Kartice paketov -->
+    <section id="paketi-seznam" class="titan-memberships">
+      <div class="titan-header">
+        <span class="header-kicker">Brez skritih pogojev &bull; Vrhunska izkušnja</span>
+        <h1>Članstva in paketi</h1>
+        <p>Izbirajte med našima glavnima paketoma ali dnevnim vstopom. Vsako članstvo vključuje neomejen dostop do vseh vadbenih con, kardio opreme in prostih uteži.</p>
+      </div>
+
+      <div class="memberships-grid">
+        <!-- TITAN BLACK CARD -->
+        <div class="membership-card membership-featured">
+          <div class="membership-top">
+            <div class="membership-title-row">
+              <h3>TITAN Black Card&reg;</h3>
+              <span class="badge-best">Najboljša izbira</span>
+            </div>
+
+            <div class="membership-price-block">
+              <span class="price-prefix">Že od</span>
+              <div class="price-main">
+                <span class="price-amount">59,90 &euro;</span>
+                <span class="price-period">/ mesec*</span>
+              </div>
+            </div>
+
+            <p class="membership-desc">
+              Popolna svoboda treninga z VIP ugodnostmi: koristite vse vodene treninge in uživajte v brezplačni osvežitvi po vadbi.
+            </p>
+
+            <ul class="card-perks">
+              <li>Neomejen vstop 06:00 – 22:00 (vsi dnevi)</li>
+              <li>Vključeni vsi skupinski in vodeni treningi</li>
+              <li>Dostop do TITAN mobilne aplikacije in načrtov</li>
+              <li>1x brezplačna kava ali izotonični napitek na obisk</li>
+            </ul>
+          </div>
+
+          <div class="membership-actions">
+            <a href="#primerjava" class="btn-link">Primerjaj pakete</a>
+            <a href="#prijava-black" class="btn-gold">Izberi Black Card</a>
+          </div>
+        </div>
+
+        <!-- CLASSIC -->
+        <div class="membership-card">
+          <div class="membership-top">
+            <div class="membership-title-row">
+              <h3>Classic</h3>
+            </div>
+
+            <div class="membership-price-block">
+              <span class="price-prefix">Že od</span>
+              <div class="price-main">
+                <span class="price-amount">44,90 &euro;</span>
+                <span class="price-period">/ mesec*</span>
+              </div>
+            </div>
+
+            <p class="membership-desc">
+              Naš osnovni paket za vse, ki želite neomejen dostop do vrhunske industrijske telovadnice, stez iz umetne trave in območja prostih uteži.
+            </p>
+
+            <ul class="card-perks">
+              <li>Neomejen vstop 06:00 – 22:00 (vsi dnevi)</li>
+              <li>Dostop do vseh trenažerjev in prostih uteži</li>
+              <li>Uporaba obeh stez iz umetne trave (Turf Tracks)</li>
+              <li>Brezplačno uvodno svetovanje s trenerjem</li>
+              <li>Brez vezave (mesečno podaljševanje)</li>
+            </ul>
+          </div>
+
+          <div class="membership-actions">
+            <a href="#primerjava" class="btn-link">Primerjaj pakete</a>
+            <a href="#prijava-classic" class="btn-dark">Izberi Classic</a>
+          </div>
+        </div>
+
+        <!-- DNEVNI / TEDENSKI VSTOP -->
+        <div class="membership-card">
+          <div class="membership-top">
+            <div class="membership-title-row">
+              <h3>Drop-In / Dnevni</h3>
+            </div>
+
+            <div class="membership-price-block">
+              <span class="price-prefix">Enkratni obisk</span>
+              <div class="price-main">
+                <span class="price-amount">9,00 &euro;</span>
+                <span class="price-period">/ dan</span>
+              </div>
+            </div>
+
+            <p class="membership-desc">
+              Idealno za obiskovalce na poti ali tiste, ki želite preizkusiti opremo in vzdušje Fitnes Centra Titan pred sklenitvijo članstva.
+            </p>
+
+            <ul class="card-perks">
+              <li>Celodnevni vstop v vse vadbene cone</li>
+              <li>Uporaba garderob in tušev</li>
+              <li>Možnost nakupa na recepciji ali spletu</li>
+              <li>Ob sklenitvi mesečnega paketa se znesek odšteje</li>
+            </ul>
+          </div>
+
+          <div class="membership-actions">
+            <a href="#faq" class="btn-link">Pogosta vprašanja</a>
+            <a href="#prijava-dnevni" class="btn-dark">Kupi karto</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Podrobna primerjava paketov -->
+    <section id="primerjava" class="titan-comparison">
+      <div class="titan-header">
+        <h2>Primerjava ugodnosti</h2>
+        <p>Pregleden seznam vseh storitev, vključenih v posamezni paket.</p>
+      </div>
+
+      <div class="table-wrapper">
+        <table class="comparison-table">
+          <thead>
+            <tr>
+              <th>Ugodnost / Storitev</th>
+              <th>Classic</th>
+              <th class="col-featured">TITAN Black Card&reg;</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Neomejen dostop (06:00 – 22:00)</td>
+              <td><span class="check">&#10003;</span></td>
+              <td class="col-featured"><span class="check">&#10003;</span></td>
+            </tr>
+            <tr>
+              <td>Proste uteži, trenažerji in kardio cona</td>
+              <td><span class="check">&#10003;</span></td>
+              <td class="col-featured"><span class="check">&#10003;</span></td>
+            </tr>
+            <tr>
+              <td>Steze iz umetne trave in funkcionalna cona</td>
+              <td><span class="check">&#10003;</span></td>
+              <td class="col-featured"><span class="check">&#10003;</span></td>
+            </tr>
+            <tr>
+              <td>Uvodni posvet in meritev telesne sestave</td>
+              <td>1x ob vpisu</td>
+              <td class="col-featured">1x mesečno</td>
+            </tr>
+            <tr>
+              <td>Vključeni skupinski in vodeni treningi</td>
+              <td>Doplačilo</td>
+              <td class="col-featured"><span class="check">&#10003;</span> Neomejeno</td>
+            </tr>
+            <tr>
+              <td>TITAN Premium aplikacija (programi + prehrana)</td>
+              <td>Doplačilo</td>
+              <td class="col-featured"><span class="check">&#10003;</span></td>
+            </tr>
+            <tr>
+              <td>Brezplačna kava ali izotonični napitek</td>
+              <td><span class="cross">&mdash;</span></td>
+              <td class="col-featured">1x na obisk</td>
+            </tr>
+            <tr>
+              <td>Popust na športno prehrano in opremo TITAN</td>
+              <td>5 %</td>
+              <td class="col-featured">15 %</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <!-- Pogosta vprašanja (FAQ) -->
+    <section id="faq" class="titan-faq">
+      <div class="titan-header">
+        <h2>Pogosta vprašanja</h2>
+      </div>
+
+      <div class="faq-grid">
+        <div class="faq-item">
+          <h4>Ali obstaja letna vezava?</h4>
+          <p>Ne. Vsi naši mesečni paketi delujejo na principu mesečnega obračuna brez dolgoročne vezave. Članstvo lahko prekinete ali zamrznete kadarkoli vsaj 7 dni pred novim obračunskim obdobjem.</p>
+        </div>
+        <div class="faq-item">
+          <h4>Kakšen je delovni čas fitnesa?</h4>
+          <p>Fitnes Center Titan je odprt vsak dan v tednu, vključno z vikendi in prazniki, od 06:00 do 22:00.</p>
+        </div>
+        <div class="faq-item">
+          <h4>Ali ponujate študentske ali upokojenske popuste?</h4>
+          <p>Da, ob predložitvi veljavnega potrdila na recepciji vam priznamo 15 % popust na paket Classic ali TITAN Black Card ter oprostitev vpisnine.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Noga strani -->
+  <footer id="kontakt" class="titan-footer">
+    <div class="footer-container">
+      <div>
+        <strong class="brand-accent">FITNES CENTER TITAN</strong>
+        <p>&copy; 2026 Vse pravice pridržane &bull; Odprto vsak dan: 06:00 – 22:00</p>
+      </div>
+      <div class="footer-links">
+        <a href="Index.html">Domov</a>
+        <a href="Index.html#oprema">Oprema in prostor</a>
+        <a href="mailto:info@fitnes-titan.si">info@fitnes-titan.si</a>
+        <a href="#glava">Nazaj na vrh &uarr;</a>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    const menuBtn = document.getElementById('mobileMenuBtn');
+    const navCollapse = document.getElementById('navbarCollapse');
+    if (menuBtn && navCollapse) {
+      menuBtn.addEventListener('click', () => {
+        const isOpen = navCollapse.classList.toggle('is-open');
+        menuBtn.classList.toggle('is-active', isOpen);
+        menuBtn.setAttribute('aria-expanded', isOpen);
+      });
+      navCollapse.querySelectorAll('a').forEach(link => {
+        link.addEventListener('click', () => {
+          navCollapse.classList.remove('is-open');
+          menuBtn.classList.remove('is-active');
+          menuBtn.setAttribute('aria-expanded', 'false');
+        });
+      });
+    }
+  </script>
+
+</body>
+</html>
